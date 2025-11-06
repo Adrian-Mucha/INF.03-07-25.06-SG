@@ -1,0 +1,9 @@
+SELECT nazwa from miejsca order by nazwa ASC;
+
+select cena, nazwa from miejsca where nazwa like 'malbork';
+
+SELECT nazwa, cena, link_obraz from miejsca where link_obraz like '0%';
+
+SELECT miejsca.nazwa, avg(wycieczki.liczba_doroslych) from miejsca join wycieczki on wycieczki.id_miejsca=miejsca.id_miejsca group by miejsca.nazwa;
+
+CREATE TABLE klienci (id_klienta INT unsigned AUTO_INCREMENT primary KEY NOt null, imie varchar(20), nazwisko varchar(40), data_ur date);

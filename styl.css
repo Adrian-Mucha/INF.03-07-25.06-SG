@@ -1,0 +1,30 @@
+*{
+    margin: 0%;
+    padding: 0%;
+
+}
+header,footer{
+    color:#B2DFDB;
+    background-color:#00838F ;
+    text-align: center;
+    flex-direction: column;
+
+}
+aside,section{
+    width: 50%;
+    height: 600px;
+    text-align: center;
+
+}
+aside{
+    background-color:#B2DFDB ;
+    float: left;
+    
+}
+section{
+    
+    float: left;
+    text-align: center;
+    background-color: white;
+}
+
